@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+build/
+*.local
+.env
+
+# .NET build folders
+bin/
+obj/
+
+# Visual Studio / IDE
+.vs/
+**/.vs/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Solution files
+*.suo
+*.ntvs*
+*.njsproj
+*.sw?
+
+# SQLite temp files
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# OS files
+.DS_Store
+Thumbs.db

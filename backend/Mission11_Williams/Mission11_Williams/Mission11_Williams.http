@@ -1,0 +1,6 @@
+@Mission11_Williams_HostAddress = http://localhost:5242
+
+GET {{Mission11_Williams_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
