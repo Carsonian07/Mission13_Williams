@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\carso\\OneDrive\\Documents\\IS413\\Mission11_Williams\\backend\\Mission11_Williams\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4DF639-9FF9-963D-5CF9-7A2912B8B5B9}|Mission11_Williams\\Mission11_Williams.csproj|c:\\users\\carso\\onedrive\\documents\\is413\\mission11_williams\\backend\\mission11_williams\\mission11_williams\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4DF639-9FF9-963D-5CF9-7A2912B8B5B9}|Mission11_Williams\\Mission11_Williams.csproj|solutionrelative:mission11_williams\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4DF639-9FF9-963D-5CF9-7A2912B8B5B9}|Mission11_Williams\\Mission11_Williams.csproj|c:\\users\\carso\\onedrive\\documents\\is413\\mission11_williams\\backend\\mission11_williams\\mission11_williams\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4DF639-9FF9-963D-5CF9-7A2912B8B5B9}|Mission11_Williams\\Mission11_Williams.csproj|solutionrelative:mission11_williams\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\carso\\OneDrive\\Documents\\IS413\\Mission11_Williams\\backend\\Mission11_Williams\\Mission11_Williams\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Mission11_Williams\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\carso\\OneDrive\\Documents\\IS413\\Mission11_Williams\\backend\\Mission11_Williams\\Mission11_Williams\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Mission11_Williams\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:55:50.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\carso\\OneDrive\\Documents\\IS413\\Mission11_Williams\\backend\\Mission11_Williams\\Mission11_Williams\\Program.cs",
+              "RelativeDocumentMoniker": "Mission11_Williams\\Program.cs",
+              "ToolTip": "C:\\Users\\carso\\OneDrive\\Documents\\IS413\\Mission11_Williams\\backend\\Mission11_Williams\\Mission11_Williams\\Program.cs",
+              "RelativeToolTip": "Mission11_Williams\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:54:15.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

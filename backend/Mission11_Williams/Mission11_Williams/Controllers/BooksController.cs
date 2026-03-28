@@ -16,9 +16,19 @@ namespace Mission11.API.Controllers
         }
 
         [HttpGet(Name = "GetBooks")]
-        public IActionResult Get(int pageSize = 5, int pageNum = 1, bool sortAscending = true)
+        public IActionResult Get(
+            int pageSize = 5,
+            int pageNum = 1,
+            bool sortAscending = true,
+            string? category = null
+        )
         {
             var query = _context.Books.AsQueryable();
+
+            if (!string.IsNullOrEmpty(category))
+            {
+                query = query.Where(b => b.Category == category);
+            }
 
             query = sortAscending
                 ? query.OrderBy(b => b.Title)
@@ -31,10 +41,22 @@ namespace Mission11.API.Controllers
                     .Take(pageSize)
                     .ToList(),
 
-                TotalNumBooks = _context.Books.Count()
+                TotalNumBooks = query.Count()
             };
 
             return Ok(something);
+        }
+
+        [HttpGet("categories")]
+        public IActionResult GetCategories()
+        {
+            var categories = _context.Books
+                .Select(b => b.Category)
+                .Distinct()
+                .OrderBy(c => c)
+                .ToList();
+
+            return Ok(categories);
         }
     }
 }

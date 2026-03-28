@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission11_Williams")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3d142d78dfa31b29b708797bada70dd62307399")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission11_Williams")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission11_Williams")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
