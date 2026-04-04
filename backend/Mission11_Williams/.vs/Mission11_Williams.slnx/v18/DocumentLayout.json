@@ -18,8 +18,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,7 +32,7 @@
               "RelativeDocumentMoniker": "Mission11_Williams\\Controllers\\BooksController.cs",
               "ToolTip": "C:\\Users\\carso\\OneDrive\\Documents\\IS413\\Mission11_Williams\\backend\\Mission11_Williams\\Mission11_Williams\\Controllers\\BooksController.cs",
               "RelativeToolTip": "Mission11_Williams\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAA1wDsAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-27T22:55:50.879Z",
               "EditorCaption": ""
@@ -43,12 +47,7 @@
               "RelativeToolTip": "Mission11_Williams\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-27T22:54:15.228Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+              "WhenOpened": "2026-03-27T22:54:15.228Z"
             }
           ]
         }
