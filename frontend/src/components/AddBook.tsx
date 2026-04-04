@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:5242";
+
 function AddBook() {
   const navigate = useNavigate();
 
@@ -25,7 +27,7 @@ function AddBook() {
   const handleSubmit = async (e: any) => {
   e.preventDefault();
 
-  const response = await fetch("http://localhost:5242/Books", {
+  const response = await fetch(`${API_BASE}/Books`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

@@ -4,6 +4,7 @@ import type { BooksResponse } from "../../types/BooksResponse";
 import { useCart } from "../context/CartContext";
 import { Link } from "react-router-dom";
 
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:5242";
 
 function BookList() {
   const [books, setBooks] = useState<Book[]>([]);
@@ -21,7 +22,7 @@ function BookList() {
 
   useEffect(() => {
   const fetchCategories = async () => {
-    const response = await fetch("http://localhost:5242/Books/categories");
+    const response = await fetch(`${API_BASE}/Books/categories`);
     const data: string[] = await response.json();
     setCategories(data);
   };
@@ -36,7 +37,7 @@ const handleCategoryChange = (category: string) => {
 
 useEffect(() => {
   const fetchBooks = async () => {
-    let url = `http://localhost:5242/Books?pageSize=${pageSize}&pageNum=${pageNum}&sortAscending=${sortAscending}`;
+    let url = `${API_BASE}/Books?pageSize=${pageSize}&pageNum=${pageNum}&sortAscending=${sortAscending}`;
 
     if (selectedCategory !== "All") {
       url += `&category=${encodeURIComponent(selectedCategory)}`;

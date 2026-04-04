@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:5242";
+
 function EditBook() {
   const navigate = useNavigate();
   const { id } = useParams();
@@ -19,7 +21,7 @@ function EditBook() {
 
   useEffect(() => {
     const fetchBook = async () => {
-      const response = await fetch(`http://localhost:5242/Books/${id}`);
+      const response = await fetch(`${API_BASE}/Books/${id}`);
       const data = await response.json();
       setBook(data);
     };
@@ -37,7 +39,7 @@ function EditBook() {
   const handleSubmit = async (e: any) => {
   e.preventDefault();
 
-  const response = await fetch(`http://localhost:5242/Books/${id}`, {
+  const response = await fetch(`${API_BASE}/Books/${id}`, {
     method: "PUT",
     headers: {
       "Content-Type": "application/json",

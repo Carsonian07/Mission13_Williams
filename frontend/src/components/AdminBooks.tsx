@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import type { Book } from "../../types/Book";
 import { useNavigate } from "react-router-dom";
 
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:5242";
+
 function AdminBooks() {
   const [books, setBooks] = useState<Book[]>([]);
 
@@ -9,7 +11,7 @@ function AdminBooks() {
 
   useEffect(() => {
     const fetchBooks = async () => {
-      const response = await fetch("http://localhost:5242/Books?pageSize=1000&pageNum=1");
+      const response = await fetch(`${API_BASE}/Books?pageSize=1000&pageNum=1`);
       const data = await response.json();
       setBooks(data.books);
     };
@@ -24,7 +26,7 @@ const handleDelete = async (id: number) => {
 
   if (!confirmDelete) return;
 
-  const response = await fetch(`http://localhost:5242/Books/${id}`, {
+  const response = await fetch(`${API_BASE}/Books/${id}`, {
     method: "DELETE",
   });
 
