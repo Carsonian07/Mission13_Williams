@@ -7,14 +7,20 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+var configuredConnectionString = builder.Configuration.GetConnectionString("BookstoreConnection");
+var sqlitePath = Path.Combine(builder.Environment.ContentRootPath, "Bookstore.sqlite");
+var sqliteConnectionString = string.IsNullOrWhiteSpace(configuredConnectionString)
+    ? $"Data Source={sqlitePath}"
+    : configuredConnectionString.Replace("Data Source=Bookstore.sqlite", $"Data Source={sqlitePath}");
+
 builder.Services.AddDbContext<BookstoreContext>(options =>
-    options.UseSqlite(builder.Configuration.GetConnectionString("BookstoreConnection")));
+    options.UseSqlite(sqliteConnectionString));
 
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowReactApp", policy =>
     {
-        policy.WithOrigins("http://localhost:5173")
+        policy.AllowAnyOrigin()
               .AllowAnyHeader()
               .AllowAnyMethod();
     });
@@ -35,5 +41,11 @@ app.UseHttpsRedirection();
 app.UseAuthorization();
 
 app.MapControllers();
+
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<BookstoreContext>();
+    db.Database.EnsureCreated();
+}
 
 app.Run();
